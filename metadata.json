@@ -1,0 +1,8 @@
+{
+  "name": "MLOps Fraud Detection Batch Prediction",
+  "description": "An interactive 3D web presentation showcasing an MLOps Architecture Design for Fraud Detection Batch Prediction on GCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
